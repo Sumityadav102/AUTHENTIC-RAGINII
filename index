@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO Meta -->
+  <title>Authentic Raginii | Ragini Rai — Entrepreneur & Personal Branding</title>
+  <meta name="description" content="Ragini Rai (Authentic Raginii) — digital creator, entrepreneur, and personal branding educator. Age doesn't define potential. Build entrepreneurial mindsets and real connections." />
+  <meta name="author" content="Ragini Rai" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Authentic Raginii | Ragini Rai" />
+  <meta property="og:description" content="Building entrepreneurial mindsets and creating real impact. Explore personal branding, business growth, and mindset lessons." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://authenticraginii.com" />
+  <meta property="og:image" content="https://authenticraginii.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- Favicon (inline SVG for premium minimal look) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23111111'/%3E%3Ctext x='50' y='68' font-size='60' font-family='Georgia, serif' fill='%23C9A96E' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    /* ---------- RESET & BASE ---------- */
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --black: #0d0d0d;
+      --white: #ffffff;
+      --beige: #f5efe9;
+      --beige-dark: #ece3d9;
+      --gold: #c9a96e;
+      --gold-light: #e8d5b7;
+      --gray: #6b6b6b;
+      --gray-light: #9a9a9a;
+      --border: rgba(0, 0, 0, 0.08);
+      --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 8px 32px rgba(0, 0, 0, 0.08);
+      --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.12);
+      --radius: 20px;
+      --radius-sm: 12px;
+      --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+      --font-display: 'Playfair Display', Georgia, serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--white);
+      color: var(--black);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    /* ---------- UTILITIES ---------- */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 16px;
+      position: relative;
+    }
+
+    .section-label::after {
+      content: '';
+      display: block;
+      width: 40px;
+      height: 1px;
+      background: var(--gold);
+      margin-top: 8px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 600;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--gray);
+      max-width: 600px;
+      line-height: 1.7;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 32px;
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      border-radius: 60px;
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-primary {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold);
+      color: var(--black);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(201, 169, 110, 0.3);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--black);
+      border: 1.5px solid var(--black);
+    }
+
+    .btn-outline:hover {
+      background: var(--black);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--black);
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(201, 169, 110, 0.3);
+    }
+
+    /* ---------- NAVIGATION ---------- */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+      transition: var(--transition);
+    }
+
+    .navbar.scrolled {
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .nav-brand {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-brand span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+    }
+
+    .nav-links a {
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--gray);
+      position: relative;
+      transition: var(--transition);
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--gold);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--black);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      padding: 10px 24px;
+      background: var(--black);
+      color: var(--white) !important;
+      border-radius: 60px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: var(--transition);
+    }
+
+    .nav-cta::after {
+      display: none !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--gold);
+      color: var(--black) !important;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 8px;
+      background: none;
+      border: none;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--black);
+      transition: var(--transition);
+      border-radius: 2px;
+    }
+
+    .hamburger.active span:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+    }
+    .hamburger.active span:nth-child(2) {
+      opacity: 0;
+    }
+    .hamburger.active span:nth-child(3) {
+      transform: rotate(-45deg) translate(5px, -5px);
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 72px;
+      background: linear-gradient(160deg, var(--white) 0%, var(--beige) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      right: -10%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(201, 169, 110, 0.08) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      width: 100%;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-tagline {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.8rem, 6vw, 4.8rem);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      margin-bottom: 8px;
+    }
+
+    .hero-title span {
+      display: block;
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .hero-subhead {
+      font-family: var(--font-display);
+      font-size: clamp(1.1rem, 2vw, 1.5rem);
+      font-weight: 400;
+      color: var(--gray);
+      margin-bottom: 24px;
+      line-height: 1.4;
+    }
+
+    .hero-intro {
+      font-size: 1.05rem;
+      color: var(--gray);
+      max-width: 520px;
+      margin-bottom: 36px;
+      line-height: 1.75;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 48px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    .hero-stat h4 {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: var(--black);
+      line-height: 1.2;
+    }
+
+    .hero-stat p {
+      font-size: 0.78rem;
+      color: var(--gray-light);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-top: 4px;
+    }
+
+    /* Hero image — user-uploaded profile photo placeholder */
+    .hero-image {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 1;
+    }
+
+    .hero-image-frame {
+      width: 100%;
+      max-width: 440px;
+      aspect-ratio: 3/4;
+      border-radius: 28px;
+      overflow: hidden;
+      background: var(--beige-dark);
+      position: relative;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-image-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition);
+    }
+
+    .hero-image-frame:hover img {
+      transform: scale(1.03);
+    }
+
+    /* glass accent */
+    .hero-glass-badge {
+      position: absolute;
+      bottom: 28px;
+      left: -24px;
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      padding: 16px 24px;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      z-index: 3;
+    }
+
+    .hero-glass-badge i {
+      font-size: 1.4rem;
+      color: var(--gold);
+    }
+
+    .hero-glass-badge p {
+      font-size: 0.78rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--black);
+    }
+
+    .hero-glass-badge p span {
+      display: block;
+      font-weight: 400;
+      font-size: 0.7rem;
+      color: var(--gray);
+    }
+
+    /* ---------- ABOUT ---------- */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about-image {
+      position: relative;
+    }
+
+    .about-image-frame {
+      aspect-ratio: 4/5;
+      border-radius: 24px;
+      overflow: hidden;
+      background: var(--beige);
+      box-shadow: var(--shadow-md);
+    }
+
+    .about-image-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-image::after {
+      content: '';
+      position: absolute;
+      inset: 20px -20px -20px 20px;
+      border: 1.5px solid var(--gold);
+      border-radius: 24px;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    .about-content .section-subtitle {
+      margin-bottom: 28px;
+    }
+
+    .about-content p {
+      color: var(--gray);
+      margin-bottom: 18px;
+      font-size: 1.02rem;
+      line-height: 1.8;
+    }
+
+    .about-signature {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-style: italic;
+      color: var(--gold);
+      margin-top: 12px;
+    }
+
+    /* ---------- LEARN / CARDS ---------- */
+    .learn-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 52px;
+    }
+
+    .learn-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px 28px;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .learn-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: var(--transition);
+    }
+
+    .learn-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: transparent;
+    }
+
+    .learn-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .learn-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--beige);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      color: var(--gold);
+      margin-bottom: 22px;
+      transition: var(--transition);
+    }
+
+    .learn-card:hover .learn-icon {
+      background: var(--gold);
+      color: var(--white);
+      transform: scale(1.05);
+    }
+
+    .learn-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .learn-card p {
+      font-size: 0.9rem;
+      color: var(--gray);
+      line-height: 1.7;
+    }
+
+    /* ---------- MISSION ---------- */
+    .mission {
+      background: var(--black);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .mission::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -20%;
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(circle, rgba(201, 169, 110, 0.12) 0%, transparent 65%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .mission .section-label {
+      color: var(--gold);
+    }
+
+    .mission .section-title {
+      color: var(--white);
+    }
+
+    .mission .section-subtitle {
+      color: var(--gray-light);
+    }
+
+    .mission-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 52px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .mission-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius);
+      padding: 44px 32px;
+      transition: var(--transition);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .mission-card:hover {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(201, 169, 110, 0.3);
+      transform: translateY(-4px);
+    }
+
+    .mission-number {
+      font-family: var(--font-display);
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--gold);
+      opacity: 0.5;
+      line-height: 1;
+      margin-bottom: 20px;
+    }
+
+    .mission-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .mission-card p {
+      font-size: 0.9rem;
+      color: var(--gray-light);
+      line-height: 1.7;
+    }
+
+    /* ---------- SOCIAL ---------- */
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 52px;
+    }
+
+    .social-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 40px 32px;
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .social-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--gold);
+    }
+
+    .social-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: var(--beige);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      color: var(--gold);
+      margin: 0 auto 20px;
+      transition: var(--transition);
+    }
+
+    .social-card:hover .social-icon {
+      background: var(--gold);
+      color: var(--white);
+    }
+
+    .social-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .social-handle {
+      font-size: 0.85rem;
+      color: var(--gray);
+      margin-bottom: 18px;
+    }
+
+    .social-stat {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--gold);
+      background: rgba(201, 169, 110, 0.1);
+      padding: 6px 16px;
+      border-radius: 60px;
+    }
+
+    /* ---------- BOOKING ---------- */
+    .booking {
+      background: linear-gradient(135deg, var(--beige) 0%, var(--white) 100%);
+      text-align: center;
+    }
+
+    .booking-inner {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .booking .section-subtitle {
+      margin: 0 auto 36px;
+      text-align: center;
+    }
+
+    .booking .section-label::after {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      margin-top: 52px;
+    }
+
+    .contact-info h3 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+    }
+
+    .contact-info p {
+      color: var(--gray);
+      margin-bottom: 32px;
+      line-height: 1.8;
+    }
+
+    .contact-detail {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+      transition: var(--transition);
+    }
+
+    .contact-detail:hover {
+      transform: translateX(4px);
+    }
+
+    .contact-detail i {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--beige);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .contact-detail a,
+    .contact-detail span {
+      font-size: 0.95rem;
+      color: var(--gray);
+    }
+
+    .contact-detail a:hover {
+      color: var(--gold);
+    }
+
+    .contact-detail strong {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gray-light);
+      font-weight: 500;
+      margin-bottom: 2px;
+    }
+
+    /* Form */
+    .contact-form {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 40px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gray);
+      margin-bottom: 8px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 14px 18px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--black);
+      background: var(--beige);
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+      background: var(--white);
+      box-shadow: 0 0 0 3px rgba(201, 169, 110, 0.15);
+    }
+
+    .form-group textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    .form-note {
+      font-size: 0.78rem;
+      color: var(--gray-light);
+      margin-top: 14px;
+      line-height: 1.6;
+    }
+
+    .form-note a {
+      color: var(--gold);
+      text-decoration: underline;
+    }
+
+    /* ---------- FOOTER ---------- */
+    .footer {
+      background: var(--black);
+      color: var(--white);
+      padding: 72px 0 36px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 48px;
+      margin-bottom: 56px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      max-width: 340px;
+    }
+
+    .footer-brand h3 {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .footer-brand h3 span {
+      color: var(--gold);
+    }
+
+    .footer-brand p {
+      font-size: 0.9rem;
+      color: var(--gray-light);
+      line-height: 1.7;
+    }
+
+    .footer-nav {
+      display: flex;
+      gap: 36px;
+      flex-wrap: wrap;
+    }
+
+    .footer-nav a {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gray-light);
+      transition: var(--transition);
+    }
+
+    .footer-nav a:hover {
+      color: var(--gold);
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 14px;
+    }
+
+    .footer-social a {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gray-light);
+      transition: var(--transition);
+    }
+
+    .footer-social a:hover {
+      background: var(--gold);
+      color: var(--black);
+      border-color: var(--gold);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-bottom p {
+      font-size: 0.8rem;
+      color: var(--gray-light);
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 1024px) {
+      .hero-inner {
+        gap: 40px;
+      }
+      .hero-title {
+        font-size: clamp(2.4rem, 5vw, 3.6rem);
+      }
+      .learn-grid,
+      .mission-grid,
+      .social-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .about-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .nav-links {
+        position: fixed;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.97);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 24px;
+        gap: 0;
+        border-bottom: 1px solid var(--border);
+        transform: translateY(-120%);
+        opacity: 0;
+        pointer-events: none;
+        transition: var(--transition);
+        box-shadow: var(--shadow-md);
+      }
+
+      .nav-links.open {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: all;
+      }
+
+      .nav-links a {
+        padding: 14px 0;
+        border-bottom: 1px solid var(--border);
+        font-size: 0.9rem;
+      }
+
+      .nav-links a:last-child {
+        border-bottom: none;
+      }
+
+      .nav-links .nav-cta {
+        text-align: center;
+        margin-top: 12px;
+        border-bottom: none;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 48px;
+        text-align: center;
+      }
+
+      .hero-content {
+        order: 2;
+      }
+
+      .hero-image {
+        order: 1;
+      }
+
+      .hero-intro {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .hero-stats {
+        justify-content: center;
+      }
+
+      .hero-glass-badge {
+        left: auto;
+        right: -12px;
+        bottom: 20px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+
+      .about-image {
+        max-width: 400px;
+        margin: 0 auto;
+      }
+
+      .about-image::after {
+        inset: 16px -16px -16px 16px;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 72px 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 0 20px;
+      }
+
+      .learn-grid,
+      .mission-grid,
+      .social-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-stats {
+        gap: 28px;
+      }
+
+      .hero-glass-badge {
+        display: none;
+      }
+
+      .footer-top {
+        flex-direction: column;
+        gap: 32px;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .contact-form {
+        padding: 28px;
+      }
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* Scroll reveal (simple) */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header>
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
+      <div class="container nav-inner">
+        <a href="#home" class="nav-brand">Authentic <span>Raginii</span></a>
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#learn">Learn</a>
+          <a href="#social">Social Media</a>
+          <a href="#contact">Contact</a>
+          <a href="https://topmate.io/ragini_24" target="_blank" rel="noopener noreferrer" class="nav-cta">Book 1:1</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-content">
+            <p class="hero-tagline">Digital Creator · Entrepreneur · Educator</p>
+            <h1 class="hero-title">
+              Authentic
+              <span>Raginii</span>
+            </h1>
+            <p class="hero-subhead">Building Entrepreneurial Mindsets. Creating Real Impact.</p>
+            <p class="hero-intro">
+              Hi, I'm Ragini Rai. I believe age doesn't define your potential. I share powerful ideas about business, personal branding, growth and entrepreneurship to help people think smarter and build their own value.
+            </p>
+            <div class="hero-buttons">
+              <a href="#about" class="btn btn-primary">Explore My Journey</a>
+              <a href="https://topmate.io/ragini_24" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Book a 1:1 Session</a>
+              <a href="https://www.instagram.com/authentic_ginii000/" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+                <i class="fab fa-instagram"></i> Follow on Instagram
+              </a>
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <h4>18+</h4>
+                <p>Years Young</p>
+              </div>
+              <div class="hero-stat">
+                <h4>100%</h4>
+                <p>Authentic</p>
+              </div>
+              <div class="hero-stat">
+                <h4>∞</h4>
+                <p>Mindset Growth</p>
+              </div>
+            </div>
+          </div>
+          <div class="hero-image">
+            <div class="hero-image-frame">
+              <!-- User's uploaded profile photograph — replace src with actual image URL -->
+              <img
+                src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=600&h=800&fit=crop&crop=face"
+                alt="Ragini Rai — Authentic Raginii, digital creator and entrepreneur"
+                width="440"
+                height="587"
+                loading="eager"
+              />
+            </div>
+            <div class="hero-glass-badge">
+              <i class="fas fa-bolt"></i>
+              <p>
+                Think Smarter
+                <span>Grow Better. Create Impact.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <div class="about-image-frame">
+              <!-- User's uploaded photograph — replace with actual image URL -->
+              <img
+                src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=500&h=625&fit=crop&crop=face"
+                alt="Ragini Rai portrait"
+                width="400"
+                height="500"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <div class="about-content reveal">
+            <span class="section-label">About Me</span>
+            <h2 class="section-title">My Story, My Vision</h2>
+            <p>
+              I'm Ragini Rai, a digital creator passionate about entrepreneurship, personal branding, business growth and mindset development.
+            </p>
+            <p>
+              Through my content, I simplify powerful concepts and share valuable lessons that help people develop an entrepreneurial mindset.
+            </p>
+            <p>
+              My mission is to inspire people to think independently, recognize opportunities and create their own value.
+            </p>
+            <p class="about-signature">— Ragini</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHAT YOU WILL LEARN ========== -->
+    <section class="section" id="learn" style="background: var(--beige);">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">What You Will Learn</span>
+          <h2 class="section-title">Knowledge That Transforms</h2>
+          <p class="section-subtitle">
+            Six pillars designed to help you think independently, build your brand, and create real value.
+          </p>
+        </div>
+        <div class="learn-grid">
+          <div class="learn-card reveal">
+            <div class="learn-icon"><i class="fas fa-fingerprint"></i></div>
+            <h3>Personal Branding</h3>
+            <p>Discover how to build a brand that is uniquely yours — authentic, memorable, and impactful in the digital world.</p>
+          </div>
+          <div class="learn-card reveal">
+            <div class="learn-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Business Growth</h3>
+            <p>Learn practical strategies to scale your ideas, attract opportunities, and grow sustainably.</p>
+          </div>
+          <div class="learn-card reveal">
+            <div class="learn-icon"><i class="fas fa-brain"></i></div>
+            <h3>Entrepreneurial Mindset</h3>
+            <p>Shift the way you think. Build resilience, spot opportunities, and develop a creator's mindset.</p>
+          </div>
+          <div class="learn-card reveal">
+            <div class="learn-icon"><i class="fas fa-gem"></i></div>
+            <h3>Hidden Business Lessons</h3>
+            <p>Uncover the unspoken truths of business and entrepreneurship that most people never talk about.</p>
+          </div>
+          <div class="learn-card reveal">
+            <div class="learn-icon"><i class="fas fa-seedling"></i></div>
+            <h3>Self Development</h3>
+            <p>Invest in yourself. Build habits, clarity, and confidence to level up personally and professionally.</p>
+          </div>
+          <div class="learn-card reveal">
+            <div class="learn-icon"><i class="fas fa-lightbulb"></i></div>
+            <h3>Smart Thinking</h3>
+            <p>Master critical thinking and decision-making frameworks that separate doers from dreamers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MISSION ========== -->
+    <section class="section mission" id="mission">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">My Mission</span>
+          <h2 class="section-title">The Three Pillars of My Work</h2>
+          <p class="section-subtitle">
+            Everything I create is built on these core objectives.
+          </p>
+        </div>
+        <div class="mission-grid">
+          <div class="mission-card reveal">
+            <div class="mission-number">01</div>
+            <h3>Build Your Own Value</h3>
+            <p>Stop waiting for permission. Learn to recognize your worth and create value that speaks for itself.</p>
+          </div>
+          <div class="mission-card reveal">
+            <div class="mission-number">02</div>
+            <h3>Think Like an Entrepreneur</h3>
+            <p>Develop the mindset, discipline, and vision that turn ordinary ideas into extraordinary ventures.</p>
+          </div>
+          <div class="mission-card reveal">
+            <div class="mission-number">03</div>
+            <h3>Grow Your Mindset</h3>
+            <p>Continuous self-development is the ultimate investment. Grow your mind, and everything else follows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SOCIAL MEDIA ========== -->
+    <section class="section" id="social">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">Connect With Me</span>
+          <h2 class="section-title">Find Me Online</h2>
+          <p class="section-subtitle">
+            Follow along for daily insights, mindset shifts, and entrepreneurial wisdom.
+          </p>
+        </div>
+        <div class="social-grid">
+          <a href="https://www.instagram.com/authentic_ginii000/" target="_blank" rel="noopener noreferrer" class="social-card reveal">
+            <div class="social-icon"><i class="fab fa-instagram"></i></div>
+            <h3>Instagram</h3>
+            <p class="social-handle">@authentic_ginii000</p>
+            <span class="social-stat">Content Creator</span>
+          </a>
+          <a href="https://www.youtube.com/@authenticginii" target="_blank" rel="noopener noreferrer" class="social-card reveal">
+            <div class="social-icon"><i class="fab fa-youtube"></i></div>
+            <h3>YouTube</h3>
+            <p class="social-handle">@authenticginii</p>
+            <span class="social-stat">Video Insights</span>
+          </a>
+          <a href="https://whatsapp.com/channel/PLACEHOLDER" target="_blank" rel="noopener noreferrer" class="social-card reveal">
+            <div class="social-icon"><i class="fab fa-whatsapp"></i></div>
+            <h3>WhatsApp Channel</h3>
+            <p class="social-handle">Authentic Raginii</p>
+            <span class="social-stat">Join Community</span>
+          </a>
+        </div>
+        <p style="text-align:center; margin-top: 28px; font-size: 0.8rem; color: var(--gray-light);">
+          <i class="fas fa-info-circle" style="color: var(--gold);"></i>
+          Followers and content statistics are editable placeholders — updated by the website owner.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== BOOK A 1:1 SESSION ========== -->
+    <section class="section booking" id="booking">
+      <div class="container">
+        <div class="booking-inner reveal">
+          <span class="section-label">1:1 Session</span>
+          <h2 class="section-title">Let's Grow Together</h2>
+          <p class="section-subtitle">
+            Want to learn, grow or discuss business and personal branding? Connect with me through a personalized 1:1 session.
+          </p>
+          <a href="https://topmate.io/ragini_24" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Book Your Session <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BUSINESS ENQUIRIES ========== -->
+    <section class="section" id="business">
+      <div class="container" style="text-align: center;">
+        <div class="reveal">
+          <span class="section-label">Business Enquiries</span>
+          <h2 class="section-title">Let's Collaborate</h2>
+          <p class="section-subtitle" style="margin: 0 auto 28px;">
+            For business collaborations, partnerships and professional enquiries:
+          </p>
+          <a href="mailto:raginibusiness24@gmail.com" class="btn btn-gold" style="margin-bottom: 16px;">
+            <i class="fas fa-envelope"></i> raginibusiness24@gmail.com
+          </a>
+          <p style="font-size: 0.85rem; color: var(--gray); margin-top: 12px;">
+            <i class="fas fa-clock" style="color: var(--gold); margin-right: 6px;"></i>
+            Response within 24–48 hours
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact" style="background: var(--beige);">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">Contact</span>
+          <h2 class="section-title">Let's Start a Conversation</h2>
+          <p class="section-subtitle">
+            Have a question, an idea, or just want to say hello? I'd love to hear from you.
+          </p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>Reach Out Directly</h3>
+            <p>Connect with me on social media or send a message using the form. I'm always open to meaningful conversations.</p>
+
+            <div class="contact-detail">
+              <i class="fab fa-instagram"></i>
+              <div>
+                <strong>Instagram</strong>
+                <a href="https://www.instagram.com/authentic_ginii000/" target="_blank" rel="noopener noreferrer">@authentic_ginii000</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <i class="fab fa-youtube"></i>
+              <div>
+                <strong>YouTube</strong>
+                <a href="https://www.youtube.com/@authenticginii" target="_blank" rel="noopener noreferrer">@authenticginii</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <i class="fab fa-whatsapp"></i>
+              <div>
+                <strong>WhatsApp Channel</strong>
+                <a href="https://whatsapp.com/channel/PLACEHOLDER" target="_blank" rel="noopener noreferrer">Join Channel</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:raginibusiness24@gmail.com">raginibusiness24@gmail.com</a>
+              </div>
+            </div>
+          </div>
+
+          <form
+            class="contact-form reveal"
+            id="contactForm"
+            action="https://formsubmit.co/raginibusiness24@gmail.com"
+            method="POST"
+            novalidate
+          >
+            <!-- FormSubmit configuration -->
+            <input type="hidden" name="_subject" value="New message from Authentic Raginii website" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="text" name="_honey" style="display: none;" />
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What is this about?" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell me more..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+              Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+            <p class="form-note">
+              <i class="fas fa-lock" style="color: var(--gold);"></i>
+              This form sends emails via <a href="https://formsubmit.co" target="_blank" rel="noopener noreferrer">FormSubmit</a>.
+              The first submission will require email verification. No fake success messages — you will be redirected to FormSubmit's confirmation page.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>Authentic <span>Raginii</span></h3>
+          <p>Think Smarter. Grow Better. Create Impact.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#learn">Learn</a>
+          <a href="#social">Social Media</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/authentic_ginii000/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.youtube.com/@authenticginii" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+          <a href="https://whatsapp.com/channel/PLACEHOLDER" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Channel">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+          <a href="mailto:raginibusiness24@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Authentic Raginii. All Rights Reserved.</p>
+        <p>Designed with purpose. Built for impact.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== JAVASCRIPT ========== -->
+  <script>
+    (function() {
+      'use strict';
+
+      // --- Sticky navbar shadow ---
+      const navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 10) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+      });
+
+      // --- Hamburger menu ---
+      const hamburger = document.getElementById('hamburger');
+      const navLinks = document.getElementById('navLinks');
+
+      hamburger.addEventListener('click', function() {
+        const isOpen = navLinks.classList.toggle('open');
+        hamburger.classList.toggle('active');
+        hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+
+      // Close menu on link click
+      navLinks.querySelectorAll('a').forEach(function(link) {
+        link.addEventListener('click', function() {
+          navLinks.classList.remove('open');
+          hamburger.classList.remove('active');
+          hamburger.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Close menu on outside click
+      document.addEventListener('click', function(e) {
+        if (!navbar.contains(e.target) && navLinks.classList.contains('open')) {
+          navLinks.classList.remove('open');
+          hamburger.classList.remove('active');
+          hamburger.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // --- Scroll reveal (Intersection Observer) ---
+      const revealElements = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver(
+          function(entries) {
+            entries.forEach(function(entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                revealObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+        );
+        revealElements.forEach(function(el) {
+          revealObserver.observe(el);
+        });
+      } else {
+        // Fallback: show all
+        revealElements.forEach(function(el) {
+          el.classList.add('visible');
+        });
+      }
+
+      // --- Contact form validation (client-side, real submission via FormSubmit) ---
+      const form = document.getElementById('contactForm');
+      if (form) {
+        form.addEventListener('submit', function(e) {
+          const name = document.getElementById('name');
+          const email = document.getElementById('email');
+          const subject = document.getElementById('subject');
+          const message = document.getElementById('message');
+          let valid = true;
+
+          [name, email, subject, message].forEach(function(field) {
+            if (!field.value.trim()) {
+              field.style.borderColor = '#e74c3c';
+              valid = false;
+            } else {
+              field.style.borderColor = '';
+            }
+          });
+
+          // Simple email pattern check
+          if (email.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
+            email.style.borderColor = '#e74c3c';
+            valid = false;
+          }
+
+          if (!valid) {
+            e.preventDefault();
+            // Focus first invalid field
+            const firstInvalid = [name, email, subject, message].find(function(f) {
+              return !f.value.trim() || (f === email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value.trim()));
+            });
+            if (firstInvalid) firstInvalid.focus();
+          }
+        });
+
+        // Clear error styling on input
+        form.querySelectorAll('input, textarea').forEach(function(field) {
+          field.addEventListener('input', function() {
+            field.style.borderColor = '';
+          });
+        });
+      }
+
+      // --- Smooth scroll for anchor links (respects reduced motion) ---
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!prefersReducedMotion) {
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+          anchor.addEventListener('click', function(e) {
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            const target = document.querySelector(targetId);
+            if (target) {
+              e.preventDefault();
+              const headerOffset = 80;
+              const elementPosition = target.getBoundingClientRect().top + window.pageYOffset;
+              const offsetPosition = elementPosition - headerOffset;
+              window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+            }
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
